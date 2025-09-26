@@ -1,0 +1,22 @@
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100%;
+    padding: 20px;
+}
+
+.login-container ion-card {
+    width: 100%;
+    max-width: 400px;
+    margin: 0;
+}
+
+.signup-link {
+    margin-top: 16px;
+}
+
+.signup-link ion-button {
+    --color: var(--ion-color-primary);
+    font-weight: 500;
+}

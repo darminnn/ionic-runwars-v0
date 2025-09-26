@@ -1,0 +1,142 @@
+.routes-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+.loading-container p {
+    margin-top: 16px;
+    color: var(--ion-color-medium);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty-state ion-icon {
+    margin-bottom: 16px;
+}
+
+.empty-state h2 {
+    margin: 16px 0 8px 0;
+    color: var(--ion-color-dark);
+}
+
+.empty-state p {
+    color: var(--ion-color-medium);
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.route-card {
+    margin-bottom: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.route-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.route-info {
+    flex: 1;
+}
+
+.route-name {
+    margin: 0 0 12px 0;
+    font-size: 1.3em;
+    font-weight: 600;
+    color: var(--ion-color-dark);
+}
+
+.route-author {
+    display: flex;
+    align-items: center;
+}
+
+.author-avatar {
+    width: 32px;
+    height: 32px;
+    margin-right: 8px;
+}
+
+.author-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.author-name {
+    margin: 0;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.route-time {
+    margin: 2px 0 0 0;
+    font-size: 0.8em;
+}
+
+.route-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-left: 16px;
+}
+
+.route-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.route-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.stat-chip {
+    --background: rgba(var(--ion-color-primary-rgb), 0.1);
+    --color: var(--ion-color-primary);
+    font-size: 0.85em;
+}
+
+.stat-chip ion-icon {
+    margin-right: 4px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .routes-container {
+        padding: 8px;
+    }
+
+    .route-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .route-image {
+        width: 100%;
+        height: 200px;
+        margin-left: 0;
+        margin-top: 12px;
+    }
+
+    .route-stats {
+        justify-content: center;
+    }
+}
